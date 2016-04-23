@@ -1,6 +1,6 @@
-Tänne kokoan Vu+ Solo SE v2:n käyttöön otossa ja käytössä vastaan tulleita asioita.
+Tänne kokoan Vu+ Solo SE v2:n käyttöönotossa ja käytössä vastaan tulleita asioita. Niitä mihin ei ole näkynyt ohjeita (= on jossain muualla).
 
-Ensimmäisenä pähkinänä tuli vastaan WLAN käyttöön otto.
+Ensimmäisenä pähkinänä tuli vastaan WLANin käyttöön otto.
 Toimii kun naputtelee komentoriville "vi /etc/wpa_supplicant.conf"
 ja lisää rivit:  
 
