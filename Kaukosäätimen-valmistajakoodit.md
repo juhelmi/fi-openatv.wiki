@@ -1,0 +1,1 @@
+# Kaukosäätimen valmistajakoodit
